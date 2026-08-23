@@ -110,7 +110,7 @@ body {
     font-size: 0.875rem;
 }
 
-.footer img {
+.footer .avatar {
     width: 30px;
     border-radius: 50%;
     border: 0.062rem solid var(--White);
@@ -170,7 +170,7 @@ body {
         opacity: 0;
     }
 
-    .container .main-img:hover .icon-view {
+    .main-img:hover .icon-view {
         opacity: 1;
         cursor: pointer;
     }

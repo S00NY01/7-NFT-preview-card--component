@@ -101,33 +101,33 @@ body {
     padding-inline-start: 1.125rem;
 }
 
-footer {
+.footer {
     display: flex;
     align-items: center;
     padding-block-start: var(--padding);
     border-top: 1px solid var(--Blue-800-line);
     color: var(--White);
-    font-size: 14px;
+    font-size: 0.875rem;
 }
 
-footer img {
+.footer img {
     width: 30px;
     border-radius: 50%;
     border: 0.062rem solid var(--White);
     margin-inline-end: 0.625rem;
 }
 
-footer .employer {
+.footer .employer {
     font-weight: 300;
 
 }
 
-footer .employer .Creator-name {
+.footer .employer .Creator-name {
     color: var(--Blue-500);
 }
 
 
-@media screen and (min-width: 375px) {
+@media screen and (min-width: 23.437rem) {
     .container {
         width: 18.75rem;
         padding: var(--padding);
@@ -149,7 +149,7 @@ footer .employer .Creator-name {
         opacity: 0;
     }
 
-    .container .main-img:hover::before {
+    .main-img:hover::before {
         opacity: 0.5;
         cursor: pointer;
     }
@@ -183,7 +183,7 @@ footer .employer .Creator-name {
     }
 
     .main-content .project-name:hover,
-    footer .employer .the-creator:hover {
+    .footer .employer .the-creator:hover {
         color: var(--Cyan-400);
         cursor: pointer;
     }
@@ -226,7 +226,7 @@ footer .employer .Creator-name {
         padding-inline-start: 1.125rem;
     }
 
-    footer {
+    .footer {
         display: flex;
         align-items: center;
         padding-block-start: var(--padding);
@@ -235,19 +235,19 @@ footer .employer .Creator-name {
         font-size: 0.875rem;
     }
 
-    footer img {
+    .footer img {
         width: 1.875rem;
         border-radius: 50%;
         border: 0.062rem solid var(--White);
         margin-inline-end: 0.625rem;
     }
 
-    footer .employer {
+    .footer .employer {
         font-weight: 300;
 
     }
 
-    footer .employer .Creator-name {
+    .footer .employer .Creator-name {
         color: var(--Blue-500);
 
     }
